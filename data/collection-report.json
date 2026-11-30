@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-23T14:37:34.806978+00:00",
+  "generatedAt": "2026-11-30T15:26:27.139341+00:00",
   "schools": 50,
-  "candidates": 276,
+  "candidates": 279,
   "coveredSchools": 50,
   "zeroSchools": 0,
   "details": [
@@ -47,9 +47,10 @@
     {
       "rank": 5,
       "school": "University of Illinois Urbana-Champaign",
-      "candidates": 32,
+      "candidates": 29,
       "coverage": "covered",
       "errors": [
+        "https://siebelschool.illinois.edu/about/people/all-faculty/department-faculty: TimeoutError",
         "https://siebelschool.illinois.edu/faculty/: HTTPError",
         "https://siebelschool.illinois.edu/directory/: HTTPError"
       ]
@@ -79,7 +80,7 @@
       "candidates": 1,
       "coverage": "covered",
       "errors": [
-        "https://www.cc.gatech.edu/faculty/: HTTPError",
+        "https://www.cc.gatech.edu/faculty/: URLError",
         "https://www.cc.gatech.edu/directory/: HTTPError"
       ]
     },
@@ -148,6 +149,7 @@
       "candidates": 1,
       "coverage": "covered",
       "errors": [
+        "https://seas.harvard.edu/faculty?research[296]=296&sort_by=field_last_name: TimeoutError",
         "https://seas.harvard.edu/people/faculty/: HTTPError",
         "https://seas.harvard.edu/directory/: HTTPError"
       ]
@@ -269,9 +271,8 @@
       "candidates": 3,
       "coverage": "covered",
       "errors": [
-        "https://ics.uci.edu/people/faculty/: URLError",
-        "https://ics.uci.edu/directory/: URLError",
-        "https://ics.uci.edu/: URLError"
+        "https://ics.uci.edu/people/faculty/: TimeoutError",
+        "https://ics.uci.edu/directory/: HTTPError"
       ]
     },
     {
@@ -315,7 +316,6 @@
       "candidates": 3,
       "coverage": "covered",
       "errors": [
-        "https://cs.uchicago.edu/people/faculty/: HTTPError",
         "https://cs.uchicago.edu/faculty/: HTTPError",
         "https://cs.uchicago.edu/directory/: HTTPError"
       ]
@@ -396,7 +396,7 @@
     {
       "rank": 40,
       "school": "Northeastern University",
-      "candidates": 14,
+      "candidates": 20,
       "coverage": "covered",
       "errors": [
         "https://www.khoury.northeastern.edu/people/faculty/: HTTPError",
